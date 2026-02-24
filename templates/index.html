@@ -1,0 +1,13 @@
+﻿<!DOCTYPE html>
+<html>
+<head><title>Vinay's Task Manager</title></head>
+<body style='background-color: #f0f0f0; font-family: sans-serif; text-align: center;'>
+    <h1>Welcome to Vinay's Project Portal</h1>
+    <h3>Current Lab Tasks:</h3>
+    <ul>
+        {% for task in tasks %}
+            <li>{{ task }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
